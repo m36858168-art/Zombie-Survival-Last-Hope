@@ -2,7 +2,7 @@ config_version=5
 
 [application]
 config/name="Zombie Survival: Last Hope"
-run/main_scene="res://scenes/hospital.tscn"
+run/main_scene="res://hospital.tscn"
 config/features=PackedStringArray("4.3", "GL Compatibility")
 config/description="نسخة أولية سهولة اللعب لمشروع Zombie Survival: Last Hope"
 
