@@ -1,8 +1,8 @@
 [gd_scene load_steps=4 format=3]
 
-[ext_resource type="Script" path="res://scripts/world.gd" id="1"]
-[ext_resource type="PackedScene" path="res://scenes/player.tscn" id="2"]
-[ext_resource type="PackedScene" path="res://scenes/zombie.tscn" id="3"]
+[ext_resource type="Script" path="res://world.gd"
+[ext_resource type="PackedScene" path="res://player.tscn"
+[ext_resource type="PackedScene" path="res://zombie.tscn"
 
 [node name="Hospital" type="Node3D"]
 script = ExtResource("1")
